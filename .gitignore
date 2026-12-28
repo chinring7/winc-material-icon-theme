@@ -1,0 +1,13 @@
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Python maintenance tools
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Upstream VS Code packages and local Winc builds
+*.vsix
+/*.zip

@@ -1,0 +1,4 @@
+{
+  "plugin.name": "Winc Material Icon Theme",
+  "plugin.description": "根据文件名和扩展名，在文件树、标签页和搜索结果中显示 Material 风格的文件图标。"
+}
