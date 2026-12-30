@@ -54,7 +54,7 @@ The plugin uses **493 icons** for **2,007 full file names** and **1,392 extensio
 
 | Reference | Version or identifier |
 | --- | --- |
-| Winc plugin | [`0.1.0`](./CHANGELOG.md#english) |
+| Winc plugin | [`0.2.0`](./CHANGELOG.md#english) |
 | Upstream release | [v5.41.0](https://github.com/material-extensions/vscode-material-icon-theme/releases/tag/v5.41.0) |
 | Release commit | [`fc676cab6b20f7db908c22bebc518a51349bf8e0`](https://github.com/material-extensions/vscode-material-icon-theme/commit/fc676cab6b20f7db908c22bebc518a51349bf8e0) |
 | Source snapshot used for the port | [`ff62907519f405c15166b7ba1188472aeceb3adf`](https://github.com/material-extensions/vscode-material-icon-theme/tree/ff62907519f405c15166b7ba1188472aeceb3adf) |

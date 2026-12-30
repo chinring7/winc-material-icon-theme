@@ -2,6 +2,22 @@
 
 [简体中文](#简体中文) · [English](#english) · [中文说明](./README.md) · [English README](./README.en.md)
 
+## 0.2.0
+
+### 简体中文
+
+**主题分类** · 2026-12-30 · [返回中文说明](./README.md) · [English](#english)
+
+- **插件分类**　在插件清单中加入 `themes` 分类，使插件显示在 Winc Registry 的 Themes（主题）分类下。
+- **版本更新**　将插件版本从 `0.1.0` 更新为 `0.2.0`。
+
+### English
+
+**Theme category** · 2026-12-30 · [Back to the English README](./README.en.md) · [简体中文](#简体中文)
+
+- **Plugin category** — Added the `themes` category to the plugin manifest so the plugin appears under Themes in Winc Registry.
+- **Version update** — Bumped the plugin version from `0.1.0` to `0.2.0`.
+
 ## 0.1.0
 
 ### 简体中文

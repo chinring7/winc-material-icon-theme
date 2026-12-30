@@ -5,9 +5,10 @@
   "id": "chinring7.winc-material-icon-theme",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "MIT (plugin), see LICENSE for third-party artwork",
   "winc": ">=0.4.0",
+  "categories": ["themes"],
   "contributes": {
     "fileIcons": [
       {

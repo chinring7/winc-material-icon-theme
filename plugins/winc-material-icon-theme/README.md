@@ -54,7 +54,7 @@ Winc 优先匹配**完整文件名**，再选择**最长的匹配扩展名**。�
 
 | 项目 | 对应版本或标识 |
 | --- | --- |
-| Winc 插件 | [`0.1.0`](./CHANGELOG.md#简体中文) |
+| Winc 插件 | [`0.2.0`](./CHANGELOG.md#简体中文) |
 | 上游正式版 | [v5.41.0](https://github.com/material-extensions/vscode-material-icon-theme/releases/tag/v5.41.0) |
 | 正式版提交 | [`fc676cab6b20f7db908c22bebc518a51349bf8e0`](https://github.com/material-extensions/vscode-material-icon-theme/commit/fc676cab6b20f7db908c22bebc518a51349bf8e0) |
 | 本次移植的源码快照 | [`ff62907519f405c15166b7ba1188472aeceb3adf`](https://github.com/material-extensions/vscode-material-icon-theme/tree/ff62907519f405c15166b7ba1188472aeceb3adf) |
