@@ -26,7 +26,7 @@
 
 ```sh
 winc plugin check plugins/winc-material-icon-theme
-winc plugin pack plugins/winc-material-icon-theme -o winc-material-icon-theme-0.2.0.zip
+winc plugin pack plugins/winc-material-icon-theme -o winc-material-icon-theme-1.0.1.zip
 ```
 
 ## 同步上游图标

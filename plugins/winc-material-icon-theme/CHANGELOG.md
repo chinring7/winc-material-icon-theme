@@ -2,6 +2,20 @@
 
 [简体中文](#简体中文) · [English](#english) · [中文说明](./README.md) · [English README](./README.en.md)
 
+## 1.0.1
+
+### 简体中文
+
+**版本更新** · 2026-12-31 · [返回中文说明](./README.md) · [English](#english)
+
+- 将插件版本更新为 `1.0.1`。
+
+### English
+
+**Version update** · 2026-12-31 · [Back to the English README](./README.en.md) · [简体中文](#简体中文)
+
+- Updated the plugin version to `1.0.1`.
+
 ## 0.2.0
 
 ### 简体中文
